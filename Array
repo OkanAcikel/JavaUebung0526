@@ -1,0 +1,14 @@
+package GetterundSetter.Array;
+
+public class Array {
+    public static void main(String[] args) {
+        
+   
+    int [] zahlen = new int [4];
+    zahlen[0] = 5;
+    zahlen[1] = 6;
+    zahlen[2] = 3;
+    zahlen[3] = 4;
+    zahlen[4] = 1;
+     }
+}
